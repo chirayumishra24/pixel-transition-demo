@@ -9,7 +9,7 @@ function App() {
         animationStepDuration={0.3}
         firstContent={
           <img
-            src="https://chirayumishra24.github.io/pixel-transition-demo/image.gif"
+            src="https://pa2-cmd.github.io/audio-chapters-gudgum/image.gif"
             alt="cat"
             style={{
               width: '100%',
